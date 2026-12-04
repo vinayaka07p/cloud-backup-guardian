@@ -1,0 +1,51 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "SourceBucketReadWriteAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject",
+        "s3:GetObjectVersion",
+        "s3:ListBucket",
+        "s3:PutObject"
+      ],
+      "Resource": [
+        "arn:aws:s3:::vinayaka-cloud-backup-source-2026",
+        "arn:aws:s3:::vinayaka-cloud-backup-source-2026/*"
+      ]
+    },
+    {
+      "Sid": "BackupBucketReadWriteAccess",
+      "Effect": "Allow",
+      "Action": [
+        "s3:PutObject",
+        "s3:GetObject",
+        "s3:GetObjectVersion",
+        "s3:ListBucket"
+      ],
+      "Resource": [
+        "arn:aws:s3:::vinayaka-cloud-backup-storage-2026",
+        "arn:aws:s3:::vinayaka-cloud-backup-storage-2026/*"
+      ]
+    },
+    {
+      "Sid": "DynamoDBBackupMetadataAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:GetItem",
+        "dynamodb:Query",
+        "dynamodb:Scan"
+      ],
+      "Resource": "arn:aws:dynamodb:ap-southeast-2:<YOUR_ACCOUNT_ID>:table/BackupMetadata"
+    },
+    {
+      "Sid": "SNSPublishAlerts",
+      "Effect": "Allow",
+      "Action": "sns:Publish",
+      "Resource": "arn:aws:sns:ap-southeast-2:<YOUR_ACCOUNT_ID>:CloudBackupGuardianNotifications"
+    }
+  ]
+}
