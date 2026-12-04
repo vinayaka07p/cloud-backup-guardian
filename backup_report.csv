@@ -1,0 +1,5 @@
+"FileName","UploadTime","BackupBucket","BackupKey","BackupStatus","ErrorMessage","ETag","FileSize","RecoveryStatus","RestoredAt"
+"TDS_JD_2026.pdf","2026-12-02T09:23:06.650Z","vinayaka-cloud-backup-storage-2026","backups/TDS_JD_2026.pdf","SUCCESS","","bcb0528125f7a415bd685a93494dd3ec","150940","RESTORED","2026-12-02T09:48:28.396115+00:00"
+"TDS_JD_2026.pdf","2026-12-02T09:48:28.721Z","vinayaka-cloud-backup-storage-2026","backups/TDS_JD_2026.pdf","SUCCESS","","bcb0528125f7a415bd685a93494dd3ec","150940","NOT_RESTORED",""
+"TDS_JD_2026.pdf","2026-12-02T18:56:48.771Z","vinayaka-cloud-backup-storage-2026","backups/TDS_JD_2026.pdf","DUPLICATE_SKIPPED","","bcb0528125f7a415bd685a93494dd3ec","150940","NOT_RESTORED",""
+"Tesco JD.pdf","2026-12-02T08:43:49.394Z","","","FAILED","""An error occurred (InvalidParameter) when calling the Publish operation: Invalid parameter: TopicArn Reason: An ARN must begin with arn, not rn:aws:sns:ap-southeast-2:520519513083:CloudBackupGuardianNotifications""","","563562","NOT_RESTORED",""
