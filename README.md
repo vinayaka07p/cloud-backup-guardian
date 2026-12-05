@@ -27,6 +27,6 @@ cloud-backup-guardian/
 ├── iam/
 │   └── least_privilege_policy.json
 ├── docs/
-│   ├── architecture.md
-│   └── backup_report.csv
-└── README.md
+│   └── architecture.md
+├── README.md
+└── backup_report.csv
